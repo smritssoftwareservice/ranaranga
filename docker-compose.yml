@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: quickestate-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: quickestate
+      POSTGRES_PASSWORD: quickestate_dev_password
+      POSTGRES_DB: quickestate
+    ports:
+      - "5432:5432"
+    volumes:
+      - quickestate_pgdata:/var/lib/postgresql/data
+
+volumes:
+  quickestate_pgdata:

@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "QuickEstate",
+    "slug": "quickestate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "quickestate",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.quickestate.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "QuickEstate uses your location to show nearby properties and estimate site-visit pickup distances."
+      }
+    },
+    "android": {
+      "package": "in.quickestate.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "replace-with-eas-project-id"
+      }
+    }
+  }
+}
